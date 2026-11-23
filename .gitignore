@@ -1,0 +1,44 @@
+# ======================
+# Roboment Robotics Camp
+# ======================
+
+# --- Video files (excluded from repo) ---
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# --- OS generated files ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# --- Arduino IDE build artifacts ---
+*.elf
+*.hex
+*.bin
+*.eep
+*.lst
+*.sym
+*.lss
+*.map
+build/
+*.o
+*.d
+
+# --- Editor/IDE files ---
+.vscode/
+*.swp
+*.swo
+*~
+.idea/
+
+# --- Temporary files ---
+*.tmp
+*.temp
+*.log

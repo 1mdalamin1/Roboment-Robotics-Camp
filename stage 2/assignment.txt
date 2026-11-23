@@ -1,0 +1,58 @@
+#Roboment_Robotics_Camp
+#Stage_02 #Assignment_6
+Full Name: MD. Al Amin
+ID: 26082018
+Topic: Arduino Nano Based Load Control
+
+
+#Roboment_Robotics_Camp
+#Stage_02 #Assignment_7
+Full Name: MD. Al Amin
+ID: 26082018
+Topic: Analog Reading
+
+
+#Roboment_Robotics_Camp
+#Stage_02 #Assignment_8
+Full Name: MD. Al Amin
+ID: 26082018
+Topic: LCD Prining
+
+
+#Roboment_Robotics_Camp
+#Stage_02 #Assignment_9
+Full Name: MD. Al Amin
+ID: 26082018
+Topic: Library Based Sensors
+
+
+#Roboment_Robotics_Camp
+#Stage_02 #Assignment_10
+Full Name: MD. Al Amin
+ID: 26082018
+Topic: IR Remote
+
+
+#Roboment_Robotics_Camp
+#Stage_02 #Assignment_11
+Full Name: MD. Al Amin
+ID: 26082018
+Topic: আল্ট্রাসনিক সেন্সর
+___________________________________________
+#Roboment_Robotics_Camp
+#Stage_02 #Assignment_12
+Full Name: MD. Al Amin
+ID: 26082018
+Topic: সাভো মোটর কন্ট্রলিং
+
+#Roboment_Robotics_Camp
+#Stage_02 #Assignment_13
+Full Name: MD. Al Amin
+ID: 26082018
+Topic: Complete Home Automation
+_____________________________________________
+
+Scanning...
+I2C device found at address 0x27  !
+done
+
